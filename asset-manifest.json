@@ -1,25 +1,25 @@
 {
   "files": {
-    "main.css": "/lovable-birthday/static/css/main.bf0240c4.css",
-    "main.js": "/lovable-birthday/static/js/main.5f99a21c.js",
-    "static/media/IMG_0974.JPG": "/lovable-birthday/static/media/IMG_0974.e5a16007d679b03971f8.JPG",
-    "static/media/IMG_4199.JPG": "/lovable-birthday/static/media/IMG_4199.74c56beeb675faed79ea.JPG",
-    "static/media/IMG_0690.JPG": "/lovable-birthday/static/media/IMG_0690.91c80c38561dba1dd8d5.JPG",
-    "static/media/IMG_5204.JPG": "/lovable-birthday/static/media/IMG_5204.bcd95f74e4ad93ec804b.JPG",
-    "static/media/IMG_6433.JPG": "/lovable-birthday/static/media/IMG_6433.7213fbae947d1c41ef54.JPG",
-    "static/media/IMG_6169.JPG": "/lovable-birthday/static/media/IMG_6169.91cc609ee02e46be2d72.JPG",
-    "static/media/IMG_8499.JPG": "/lovable-birthday/static/media/IMG_8499.5aa3251818bfbc2f83f9.JPG",
-    "static/media/IMG_0981.JPG": "/lovable-birthday/static/media/IMG_0981.fa05494152e711cb307a.JPG",
-    "static/media/IMG_6145.JPG": "/lovable-birthday/static/media/IMG_6145.50f486074727a82266a5.JPG",
-    "static/media/IMG_6144.JPG": "/lovable-birthday/static/media/IMG_6144.1c560e00dccaa1f65069.JPG",
-    "static/media/IMG_8652.JPG": "/lovable-birthday/static/media/IMG_8652.03c81eb656d5cd2430f2.JPG",
-    "static/media/IMG_1015.JPG": "/lovable-birthday/static/media/IMG_1015.78924e1dad0e8d3ff99e.JPG",
-    "index.html": "/lovable-birthday/index.html",
-    "main.bf0240c4.css.map": "/lovable-birthday/static/css/main.bf0240c4.css.map",
-    "main.5f99a21c.js.map": "/lovable-birthday/static/js/main.5f99a21c.js.map"
+    "main.css": "/Birthday/static/css/main.bf0240c4.css",
+    "main.js": "/Birthday/static/js/main.3c5a9af8.js",
+    "static/media/IMG_0974.JPG": "/Birthday/static/media/IMG_0974.e5a16007d679b03971f8.JPG",
+    "static/media/IMG_4199.JPG": "/Birthday/static/media/IMG_4199.74c56beeb675faed79ea.JPG",
+    "static/media/IMG_0690.JPG": "/Birthday/static/media/IMG_0690.91c80c38561dba1dd8d5.JPG",
+    "static/media/IMG_5204.JPG": "/Birthday/static/media/IMG_5204.bcd95f74e4ad93ec804b.JPG",
+    "static/media/IMG_6433.JPG": "/Birthday/static/media/IMG_6433.7213fbae947d1c41ef54.JPG",
+    "static/media/IMG_6169.JPG": "/Birthday/static/media/IMG_6169.91cc609ee02e46be2d72.JPG",
+    "static/media/IMG_8499.JPG": "/Birthday/static/media/IMG_8499.5aa3251818bfbc2f83f9.JPG",
+    "static/media/IMG_0981.JPG": "/Birthday/static/media/IMG_0981.fa05494152e711cb307a.JPG",
+    "static/media/IMG_6145.JPG": "/Birthday/static/media/IMG_6145.50f486074727a82266a5.JPG",
+    "static/media/IMG_6144.JPG": "/Birthday/static/media/IMG_6144.1c560e00dccaa1f65069.JPG",
+    "static/media/IMG_8652.JPG": "/Birthday/static/media/IMG_8652.03c81eb656d5cd2430f2.JPG",
+    "static/media/IMG_1015.JPG": "/Birthday/static/media/IMG_1015.78924e1dad0e8d3ff99e.JPG",
+    "index.html": "/Birthday/index.html",
+    "main.bf0240c4.css.map": "/Birthday/static/css/main.bf0240c4.css.map",
+    "main.3c5a9af8.js.map": "/Birthday/static/js/main.3c5a9af8.js.map"
   },
   "entrypoints": [
     "static/css/main.bf0240c4.css",
-    "static/js/main.5f99a21c.js"
+    "static/js/main.3c5a9af8.js"
   ]
 }
