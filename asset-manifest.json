@@ -1,25 +1,23 @@
 {
   "files": {
     "main.css": "/Birthday/static/css/main.bf0240c4.css",
-    "main.js": "/Birthday/static/js/main.3c5a9af8.js",
-    "static/media/IMG_0974.JPG": "/Birthday/static/media/IMG_0974.e5a16007d679b03971f8.JPG",
-    "static/media/IMG_4199.JPG": "/Birthday/static/media/IMG_4199.74c56beeb675faed79ea.JPG",
-    "static/media/IMG_0690.JPG": "/Birthday/static/media/IMG_0690.91c80c38561dba1dd8d5.JPG",
-    "static/media/IMG_5204.JPG": "/Birthday/static/media/IMG_5204.bcd95f74e4ad93ec804b.JPG",
-    "static/media/IMG_6433.JPG": "/Birthday/static/media/IMG_6433.7213fbae947d1c41ef54.JPG",
-    "static/media/IMG_6169.JPG": "/Birthday/static/media/IMG_6169.91cc609ee02e46be2d72.JPG",
-    "static/media/IMG_8499.JPG": "/Birthday/static/media/IMG_8499.5aa3251818bfbc2f83f9.JPG",
-    "static/media/IMG_0981.JPG": "/Birthday/static/media/IMG_0981.fa05494152e711cb307a.JPG",
-    "static/media/IMG_6145.JPG": "/Birthday/static/media/IMG_6145.50f486074727a82266a5.JPG",
-    "static/media/IMG_6144.JPG": "/Birthday/static/media/IMG_6144.1c560e00dccaa1f65069.JPG",
-    "static/media/IMG_8652.JPG": "/Birthday/static/media/IMG_8652.03c81eb656d5cd2430f2.JPG",
-    "static/media/IMG_1015.JPG": "/Birthday/static/media/IMG_1015.78924e1dad0e8d3ff99e.JPG",
+    "main.js": "/Birthday/static/js/main.05987d8b.js",
+    "static/media/0a15c86a-8f54-40f0-b14f-af0fdc85074c.jpg": "/Birthday/static/media/0a15c86a-8f54-40f0-b14f-af0fdc85074c.6aaa428faa01fc56d56f.jpg",
+    "static/media/b5cb1047-911c-478d-a12d-25262dd26024.jpg": "/Birthday/static/media/b5cb1047-911c-478d-a12d-25262dd26024.309b967d62faf416fd73.jpg",
+    "static/media/IMG_0690.JPG": "/Birthday/static/media/IMG_0690.33eba39169e9ab1afca8.JPG",
+    "static/media/Theri - Vijay Samantha.jpg": "/Birthday/static/media/Theri - Vijay Samantha.4616ef167695f04bd14e.jpg",
+    "static/media/Samantha and Vijay stills from Mersal \u0000#tamil….jpg": "/Birthday/static/media/Samantha and Vijay stills from Mersal #tamil….2e33990109c86e6721e3.jpg",
+    "static/media/091f6757-421b-4c0a-979a-92fd1e9ee87c.jpg": "/Birthday/static/media/091f6757-421b-4c0a-979a-92fd1e9ee87c.f54a8b96189e48486844.jpg",
+    "static/media/30156fca-1274-48b6-bbfb-e009c91c5bb7.jpg": "/Birthday/static/media/30156fca-1274-48b6-bbfb-e009c91c5bb7.138a478a2e06a16b4cbb.jpg",
+    "static/media/b3392c64-aa5e-4464-b30f-3290b6e9a3fa.jpg": "/Birthday/static/media/b3392c64-aa5e-4464-b30f-3290b6e9a3fa.878852c80e18b2f579c9.jpg",
+    "static/media/83668225-1317-4c93-b838-e9f71771830f.jpg": "/Birthday/static/media/83668225-1317-4c93-b838-e9f71771830f.a06386c022924503a10c.jpg",
+    "static/media/d215aa1f-2a05-467c-bee8-2863c157953d.jpg": "/Birthday/static/media/d215aa1f-2a05-467c-bee8-2863c157953d.9a9fedff235315ba6bb0.jpg",
     "index.html": "/Birthday/index.html",
     "main.bf0240c4.css.map": "/Birthday/static/css/main.bf0240c4.css.map",
-    "main.3c5a9af8.js.map": "/Birthday/static/js/main.3c5a9af8.js.map"
+    "main.05987d8b.js.map": "/Birthday/static/js/main.05987d8b.js.map"
   },
   "entrypoints": [
     "static/css/main.bf0240c4.css",
-    "static/js/main.3c5a9af8.js"
+    "static/js/main.05987d8b.js"
   ]
 }
